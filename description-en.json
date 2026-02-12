@@ -1,4 +1,5 @@
 {
+  "description": "Processes Evernote export content, transforms notes to normalized markdown/text artifacts, and emits structured knowledge items.",
   "domainCategory": "Productivity",
   "subjectiveTechnologyElement": "DataSources",
   "publisher": "BrainBoost Ltd.",
@@ -9,7 +10,7 @@
     {
       "type": "splitList",
       "title": "Evernote",
-      "text": "A Subjective data source for Evernote.",
+      "text": "Processes Evernote export content, transforms notes to normalized markdown/text artifacts, and emits structured knowledge items.",
       "image": {
         "src": "/subjective_evernote_datasource/icon.svg",
         "alt": "Evernote icon"
