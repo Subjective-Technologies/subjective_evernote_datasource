@@ -1,0 +1,19 @@
+﻿[project]
+name = "subjective_evernote_datasource"
+version = "0.1.0"
+description = "Subjective data source plugin: Evernote."
+requires-python = ">=3.12"
+dependencies = [
+  "subjective-abstract-data-source-package @ git+https://github.com/PabloBorda/subjective-abstract-data-source-package.git",
+  "brainboost-data-source-logger-package @ git+https://github.com/PabloBorda/brainboost_data_source_logger_package.git",
+  "brainboost-configuration-package @ git+https://github.com/PabloBorda/brainboost_configuration_package.git",
+  "brainboost-rclone-oauth-package @ git+https://github.com/Subjective-Technologies/brainboost_rclone_oauth_package.git",
+  "lxml",
+  "markdownify",
+  "beautifulsoup4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
